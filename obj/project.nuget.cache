@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "66V87WYG6rzxl2UCHuqB9YTE5jcp32+eaXgE6GM/HPG12qIu6a3+18LGcMEZ9REvErEOl1Va8qWvZvD6nEwg9Q==",
+  "success": true,
+  "projectFilePath": "/mnt/Home/joseph/Documents/Coding/PulsarMods/PulsarSkipIntro/PulsarSkipIntro.csproj",
+  "expectedPackageFiles": [
+    "/home/joseph/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "/home/joseph/.nuget/packages/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
